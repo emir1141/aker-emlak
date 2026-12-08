@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aker Emlak | İletişim</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigasyon menusu -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                AKER<span>EMLAK</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="ilanlar.html">İlanlar</a></li>
+                <li><a href="favoriler.html">Favoriler</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html" class="active">İletişim</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sayfa basligi -->
+
+        <section class="page-banner">
+
+            <h1>İletişim</h1>
+
+            <p>
+                Hayalinizdeki yaşam alanı için bizimle iletişime geçin.
+            </p>
+
+        </section>
+
+        <section class="contact-section">
+
+            <!-- Iletisim bilgileri -->
+
+            <div class="contact-info">
+
+                <h2>İletişim Bilgileri</h2>
+
+                <p>
+                    Gayrimenkul ilanlarımız ve hizmetlerimiz
+                    hakkında bilgi almak için formu kullanabilirsiniz.
+                </p>
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">⌖</span>
+
+                    <div>
+                        <h3>Adres</h3>
+                        <p>İstanbul, Türkiye</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">✉</span>
+
+                    <div>
+                        <h3>E-posta</h3>
+                        <p>akeremlakk@gmail.com</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <span class="contact-icon">◷</span>
+
+                    <div>
+                        <h3>Çalışma Saatleri</h3>
+                        <p>Pazartesi - Cumartesi</p>
+                        <p>09.00 - 18.00</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-notice">
+
+                    <p>
+                        Bu site bir eğitim projesidir.
+                        İletişim bilgileri örnek amaçlıdır.
+                        Form gerçek bir mesaj göndermez.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Iletisim formu -->
+
+            <div class="contact-form-box">
+
+                <h2>Bize Mesaj Gönderin</h2>
+
+                <p>
+                    Aşağıdaki formu doldurarak iletişim
+                    talebi oluşturmayı deneyebilirsiniz.
+                </p>
+
+                <form id="contact-form" novalidate>
+
+                    <!-- Ad soyad -->
+
+                    <div class="form-group">
+
+                        <label for="fullname">Ad Soyad *</label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            placeholder="Adınız ve soyadınız"
+                            aria-describedby="name-error"
+                            required
+                        >
+
+                        <small class="error-message" id="name-error"></small>
+
+                    </div>
+
+                    <!-- E-posta -->
+
+                    <div class="form-group">
+
+                        <label for="email">E-posta *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="ornek@email.com"
+                            aria-describedby="email-error"
+                            required
+                        >
+
+                        <small class="error-message" id="email-error"></small>
+
+                    </div>
+
+                    <!-- Telefon -->
+
+                    <div class="form-group">
+
+                        <label for="phone">Telefon *</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="05XX XXX XX XX"
+                            aria-describedby="phone-error"
+                            required
+                        >
+
+                        <small class="error-message" id="phone-error"></small>
+
+                    </div>
+
+                    <!-- Konu -->
+
+                    <div class="form-group">
+
+                        <label for="subject">Konu *</label>
+
+                        <select
+                            id="subject"
+                            aria-describedby="subject-error"
+                            required
+                        >
+
+                            <option value="">Konu seçiniz</option>
+
+                            <option value="satilik">Satılık İlan</option>
+
+                            <option value="kiralik">Kiralık İlan</option>
+
+                            <option value="danismanlik">Danışmanlık</option>
+
+                            <option value="diger">Diğer</option>
+
+                        </select>
+
+                        <small class="error-message" id="subject-error"></small>
+
+                    </div>
+
+                    <!-- Mesaj -->
+
+                    <div class="form-group">
+
+                        <label for="message">Mesajınız *</label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Mesajınızı yazınız..."
+                            aria-describedby="message-error"
+                            required
+                        ></textarea>
+
+                        <small class="error-message" id="message-error"></small>
+
+                    </div>
+
+                    <!-- Gonderme butonu -->
+
+                    <button type="submit" class="btn submit-btn">
+
+                        Mesaj Gönder
+
+                    </button>
+
+                    <div id="form-success" class="success-message" role="status" hidden></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Alt bilgi -->
+
+    <footer>
+
+        <h3>AKER EMLAK</h3>
+
+        <p>Yaşamın yeni adresi.</p>
+
+        <p>&copy; 2026 Aker Emlak. Tüm hakları saklıdır.</p>
+
+        <p>Web Programlama Dersi - Final Projesi</p>
+
+    </footer>
+
+    <script src="js/form.js"></script>
+
+</body>
+
+</html>

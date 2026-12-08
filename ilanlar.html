@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aker Emlak | İlanlar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigasyon menusu -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                AKER<span>EMLAK</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="ilanlar.html" class="active">İlanlar</a></li>
+                <li><a href="favoriler.html">Favoriler</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sayfa basligi -->
+        <section class="page-banner">
+
+            <h1>Gayrimenkul İlanları</h1>
+
+            <p>Hayalinizdeki yaşam alanını bulun.</p>
+
+        </section>
+
+        <!-- Ilanlar ve filtreleme -->
+        <section class="listings-section">
+
+            <div class="filter-panel">
+
+                <div class="filter-group">
+
+                    <label for="search-input">İlan veya ilçe ara</label>
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Örn. Kadıköy, villa..."
+                    >
+
+                </div>
+
+                <div class="filter-group">
+
+                    <label for="type-filter">İlan türü</label>
+
+                    <select id="type-filter">
+                        <option value="all">Tüm İlanlar</option>
+                        <option value="Satılık">Satılık</option>
+                        <option value="Kiralık">Kiralık</option>
+                    </select>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <label for="sort-filter">Fiyat sıralaması</label>
+
+                    <select id="sort-filter">
+                        <option value="default">Varsayılan</option>
+                        <option value="asc">Düşükten Yükseğe</option>
+                        <option value="desc">Yüksekten Düşüğe</option>
+                    </select>
+
+                </div>
+
+                <button type="button" id="reset-filter" class="btn">
+                    Filtreleri Temizle
+                </button>
+
+            </div>
+
+            <!-- Bulunan ilan sayisi -->
+            <p id="result-count" aria-live="polite"></p>
+
+            <!-- JavaScript ile olusturulan ilanlar -->
+            <div id="ilan-listesi" class="property-grid"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Alt bilgi -->
+    <footer>
+
+        <h3>AKER EMLAK</h3>
+
+        <p>Yaşamın yeni adresi.</p>
+
+        <p>&copy; 2026 Aker Emlak. Tüm hakları saklıdır.</p>
+
+        <p>Web Programlama Dersi - Final Projesi</p>
+
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/ilanlar.js"></script>
+
+</body>
+
+</html>
