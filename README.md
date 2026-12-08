@@ -91,7 +91,7 @@ https://emir1141.github.io/aker-emlak/
 ## Kaynaklar
 
 - Ders kapsamında öğrenilen HTML, CSS ve JavaScript konuları
-- ChatGPT: Kodlama desteği, hata çözümü ve teknik açıklamalar
+- Kod geliştirme, teknik açıklamalar ve hata düzeltmelerinde yapay zekâ desteği alınmıştır.
 
 ## Açıklama
 
