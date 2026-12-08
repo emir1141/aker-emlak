@@ -78,8 +78,6 @@ https://emir1141.github.io/aker-emlak/
 
 ![Mobil Ana Sayfa](screenshots/mobil-anasayfa.png.png)
 
-![Mobil İlanlar](screenshots/mobil-ilanlar.png.png)
-
 ## Karşılaşılan Sorunlar ve Çözümler
 
 - Görsel dosyalarının isimleri JavaScript dosyasıyla
