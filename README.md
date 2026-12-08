@@ -56,29 +56,29 @@ https://emir1141.github.io/aker-emlak/
 
 ### Ana Sayfa
 
-![Ana Sayfa](screenshots/anasayfa.png)
+![Ana Sayfa](screenshots/anasayfa.png.png)
 
 ### İlanlar Sayfası
 
-![İlanlar](screenshots/ilanlar.png)
+![İlanlar](screenshots/ilanlar.png.png)
 
 ### Favoriler Sayfası
 
-![Favoriler](screenshots/favoriler.png)
+![Favoriler](screenshots/favoriler.png.png)
 
 ### Hakkımızda Sayfası
 
-![Hakkımızda](screenshots/hakkimizda.png)
+![Hakkımızda](screenshots/hakkimizda.png.png)
 
 ### İletişim Sayfası
 
-![İletişim](screenshots/iletisim.png)
+![İletişim](screenshots/iletisim.png.png)
 
 ### Mobil Görünüm
 
-![Mobil Ana Sayfa](screenshots/mobil-anasayfa.png)
+![Mobil Ana Sayfa](screenshots/mobil-anasayfa.png.png)
 
-![Mobil İlanlar](screenshots/mobil-ilanlar.png)
+![Mobil İlanlar](screenshots/mobil-ilanlar.png.png)
 
 ## Karşılaşılan Sorunlar ve Çözümler
 
